@@ -1,0 +1,46 @@
+{
+  "width": 10,
+  "delay": 2,
+  "partitions": [
+    "a",
+    "b"
+  ],
+  "events": [
+    {
+      "partition": "a",
+      "offset": 0,
+      "time": 1,
+      "value": 2
+    },
+    {
+      "partition": "b",
+      "offset": 0,
+      "time": 8,
+      "value": 3
+    },
+    {
+      "partition": "a",
+      "offset": 1,
+      "time": 15,
+      "value": 6
+    },
+    {
+      "partition": "a",
+      "offset": 1,
+      "time": 15,
+      "value": 6
+    },
+    {
+      "partition": "b",
+      "offset": 1,
+      "time": 12,
+      "value": 4
+    },
+    {
+      "partition": "a",
+      "offset": 2,
+      "time": 3,
+      "value": 9
+    }
+  ]
+}

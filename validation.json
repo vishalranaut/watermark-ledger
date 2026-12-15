@@ -1,0 +1,19 @@
+{
+  "node": "v24.24.0",
+  "command": "node --test",
+  "passed": 6,
+  "failed": 0,
+  "benchmark": {
+    "workload": "2000 events across two partitions",
+    "node": "v24.24.0",
+    "os": "linux",
+    "arch": "x64",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "iterations": 75,
+    "warmup": 8,
+    "medianMs": 0.1378,
+    "p95Ms": 0.27992
+  },
+  "typecheck": "TypeScript 5.9.3 strict, no errors",
+  "format": "Prettier 3.6.2 passed"
+}
